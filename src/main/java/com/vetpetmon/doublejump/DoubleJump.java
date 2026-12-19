@@ -9,13 +9,11 @@ import net.minecraftforge.fml.javafmlmod.FMLJavaModLoadingContext;
 import org.slf4j.Logger;
 
 // The value here should match an entry in the META-INF/mods.toml file
-@Mod(com.vetpetmon.doublejump.DoubleJump.MODID)
+@Mod(DoubleJump.MODID)
 public class DoubleJump
 {
     // Resource name
     public static final String MODID = "doublejump";
-    // logging
-    public static final Logger LOGGER = LogUtils.getLogger();
 
     //We're not doing too much in here; worst we are going to do here is a singular mixin file
     public DoubleJump(FMLJavaModLoadingContext context)
