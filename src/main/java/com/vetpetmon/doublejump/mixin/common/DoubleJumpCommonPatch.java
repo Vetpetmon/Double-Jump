@@ -15,7 +15,7 @@ public class DoubleJumpCommonPatch {
         // get the player instance from the mixin
         Player player = (Player) (Object) this;
         // ensure that the player is not null and is on the server side
-        if (player == null || player.level().isClientSide) {
+        if (player != null || !player.level().isClientSide) {
             // This is where we fire the event for other mods to use
             EventFactory.createOnPlayerJumpEvent(player, player.onGround());
         }
